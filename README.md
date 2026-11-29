@@ -48,6 +48,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | November 26, 2026 | [3360](https://leetcode.com/problems/stone-removal-game/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3360) | 🟢 Easy |
 | November 27, 2026 | [3946](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3946) | 🟡 Medium |
 | November 28, 2026 | [3947](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3947) | 🟡 Medium |
+| November 29, 2026 | [2076](https://leetcode.com/problems/process-restricted-friend-requests/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2076) | 🔴 Hard |
 
 </details>
 
