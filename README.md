@@ -22,6 +22,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 |--------------|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|------------|
 | December 1, 2026 | [1201](https://leetcode.com/problems/ugly-number-iii/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1201) | 🟡 Medium |
 | December 2, 2026 | [1202](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1202) | 🟡 Medium |
+| December 3, 2026 | [1203](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1203) | 🔴 Hard |
 
 </details>
 
