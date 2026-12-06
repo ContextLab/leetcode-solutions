@@ -25,6 +25,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 3, 2026 | [1203](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1203) | 🔴 Hard |
 | December 4, 2026 | [3884](https://leetcode.com/problems/first-matching-character-from-both-ends/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3884) | 🟢 Easy |
 | December 5, 2026 | [3561](https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3561) | 🟡 Medium |
+| December 6, 2026 | [2097](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2097) | 🔴 Hard |
 
 </details>
 
