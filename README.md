@@ -28,6 +28,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 6, 2026 | [2097](https://leetcode.com/problems/valid-arrangement-of-pairs/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2097) | 🔴 Hard |
 | December 7, 2026 | [2086](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2086) | 🟡 Medium |
 | December 8, 2026 | [2256](https://leetcode.com/problems/minimum-average-difference/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2256) | 🟡 Medium |
+| December 9, 2026 | [2301](https://leetcode.com/problems/match-substring-after-replacement/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2301) | 🔴 Hard |
 
 </details>
 
