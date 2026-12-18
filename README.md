@@ -37,6 +37,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 15, 2026 | [1992](https://leetcode.com/problems/find-all-groups-of-farmland/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1992) | 🟡 Medium |
 | December 16, 2026 | [3738](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3738) | 🟡 Medium |
 | December 17, 2026 | [3872](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3872) | 🟡 Medium |
+| December 18, 2026 | [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3500) | 🔴 Hard |
 
 </details>
 
