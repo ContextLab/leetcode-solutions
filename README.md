@@ -40,6 +40,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 18, 2026 | [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3500) | 🔴 Hard |
 | December 19, 2026 | [1961](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1961) | 🟢 Easy |
 | December 20, 2026 | [2104](https://leetcode.com/problems/sum-of-subarray-ranges/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2104) | 🟡 Medium |
+| December 21, 2026 | [2060](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2060) | 🔴 Hard |
 
 </details>
 
