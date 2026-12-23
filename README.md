@@ -42,6 +42,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 20, 2026 | [2104](https://leetcode.com/problems/sum-of-subarray-ranges/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2104) | 🟡 Medium |
 | December 21, 2026 | [2060](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2060) | 🔴 Hard |
 | December 22, 2026 | [3545](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3545) | 🟢 Easy |
+| December 23, 2026 | [2262](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2262) | 🔴 Hard |
 
 </details>
 
