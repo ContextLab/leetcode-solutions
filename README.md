@@ -44,6 +44,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 22, 2026 | [3545](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3545) | 🟢 Easy |
 | December 23, 2026 | [2262](https://leetcode.com/problems/total-appeal-of-a-string/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2262) | 🔴 Hard |
 | December 24, 2026 | [319](https://leetcode.com/problems/bulb-switcher/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/319) | 🟡 Medium |
+| December 25, 2026 | [672](https://leetcode.com/problems/bulb-switcher-ii/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/672) | 🟡 Medium |
 
 </details>
 
