@@ -49,6 +49,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | December 27, 2026 | [3894](https://leetcode.com/problems/traffic-signal-color/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3894) | 🟢 Easy |
 | December 28, 2026 | [3964](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3964) | 🟡 Medium |
 | December 29, 2026 | [3530](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3530) | 🔴 Hard |
+| December 30, 2026 | [2053](https://leetcode.com/problems/kth-distinct-string-in-an-array/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2053) | 🟢 Easy |
 
 </details>
 
