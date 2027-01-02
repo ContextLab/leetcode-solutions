@@ -21,6 +21,7 @@ This means you'll always find an AI-generated solution to compare with or learn 
 | 📆 Date         | ⚙️ Problem                                                                                                     | 📝 Link to notes                                                                                             | 🚦 Difficulty |
 |--------------|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|------------|
 | January 1, 2027 | [278](https://leetcode.com/problems/first-bad-version/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/278) | 🟢 Easy |
+| January 2, 2027 | [1796](https://leetcode.com/problems/second-largest-digit-in-a-string/description/?envType=daily-question) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1796) | 🟢 Easy |
 
 </details>
 
